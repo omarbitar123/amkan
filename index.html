@@ -1,0 +1,209 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Clone Mockup</title>
+    <style>
+        /* 1. إعدادات الجسم والخلفية (اللون الداكن المشابه لـ GitHub) */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            background-color: #0D1117; /* لون خلفية GitHub الداكن */
+            color: #c9d1d9; /* لون النص الافتراضي الفاتح */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* 2. تصميم منطقة المحتوى الرئيسية */
+        .main-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        /* 3. العنوان الرئيسي */
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            color: #ffffff; /* أبيض ناصع للعناوين */
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        h1 span {
+            display: block; /* لجعل "together" في سطر منفصل كما في الصورة */
+        }
+
+        /* 4. النص الوصفي */
+        .description {
+            font-size: 1.25rem;
+            color: #8b949e; /* لون رمادي فاتح للنص الثانوي */
+            margin-bottom: 30px;
+        }
+
+        /* 5. منطقة الإدخال والأزرار */
+        .input-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .input-field {
+            padding: 10px 15px;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-size: 1rem;
+            flex-grow: 1;
+            max-width: 350px; /* تحديد عرض حقل الإدخال */
+        }
+
+        /* 6. الزر الأخضر (الزر المطلوب) */
+        .btn-green {
+            background-color: #238636; /* لون أخضر GitHub */
+            color: #ffffff;
+            border: 1px solid #238636;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-green:hover {
+            background-color: #2ea043; /* لون أفتح عند التحويم */
+        }
+
+        /* 7. الزر الثانوي (Try GitHub Copilot free) */
+        .btn-secondary {
+            background-color: transparent;
+            color: #c9d1d9;
+            border: 1px solid #30363d;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background-color: #161b22;
+            border-color: #484f58;
+        }
+
+        /* 8. تصميم الشريط العلوي (لإضافة بعض الواقعية) */
+        .header {
+            width: 100%;
+            padding: 15px 50px;
+            background-color: #161b22; /* لون أغمق قليلاً للرأس */
+            position: absolute;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        .header-nav a {
+            color: #c9d1d9;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+        }
+
+        .header-nav a:hover {
+            color: #ffffff;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-right input[type="text"] {padding: 5px 10px;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            margin-right: 10px;
+        }
+
+        .header-right .btn-sign {
+            background-color: transparent;
+            color: #c9d1d9;
+            border: 1px solid #30363d;
+            padding: 5px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-left: 5px;
+        }
+        .header-right .btn-sign:hover {
+            background-color: #161b22;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- الشريط العلوي (للمحاكاة) -->
+    <header class="header">
+        <div class="header-nav">
+            <!-- يمكن إضافة روابط مثل Solutions, Open Source, Enterprise, Pricing هنا -->
+            <span>GitHub Mockup</span>
+        </div>
+        <div class="header-right">
+            <input type="text" placeholder="Search or jump to...">
+            <button class="btn-sign">Sign in</button>
+            <button class="btn-sign">Sign up</button>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="main-content">
+        
+        <!-- رسالة الترويج الزرقاء (اختياري) -->
+        <div style="background-color: #1f2328; border: 1px solid #30363d; padding: 10px 20px; border-radius: 10px; display: inline-block; margin-bottom: 30px; font-size: 0.9rem;">
+            &#x1F42D; Explore the latest tools from Universe '25 &gt;
+        </div>
+
+        <h1>
+            The future of building happens <span>together</span>
+        </h1>
+
+        <p class="description">
+            Tools and trends evolve, but collaboration endures. With GitHub, developers, agents, and code come together on one platform.
+        </p>
+
+        <!-- حقل الإدخال والأزرار -->
+        <div class="input-group">
+            <!-- حقل الإدخال (لإدخال البريد الإلكتروني مثلاً) -->
+            <input type="email" placeholder="Email address" class="input-field">
+            
+            <!-- الزر الأخضر الذي ينقلك للرابط -->
+            <a href="https://omarbitar123.github.io/agdoda/" target="_blank">
+                <button class="btn-green">
+                    hello get no! 
+                </button>
+            </a>
+            
+            <!-- الزر الثانوي -->
+            <button class="btn-secondary">
+                Try GitHub Copilot free
+            </button>
+        </div>
+
+    </div>
+
+</body>
+</html>
